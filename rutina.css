@@ -1,0 +1,234 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #101820;
+    transition: background-color 0.5s ease;
+}
+
+#header ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding-inline-start: auto; /* Ajusta el valor según tus necesidades o utiliza "auto" */
+    padding-inline-end: auto;   /* Ajusta el valor según tus necesidades o utiliza "auto" */
+    justify-content: center;   /* Centra los elementos en el contenedor */
+}
+
+#header ul li {
+    position: relative;
+}
+
+#header ul li a {
+    position: relative;
+    padding: auto;
+    font-size: 1.5em;
+    text-decoration: none;
+    line-height: 1em;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.5);
+}
+
+#header ul li a::before {
+    content: attr(data-text);
+    position: absolute;
+    color: var(--clr);
+    width: 0;
+    overflow: hidden;
+    transition: 1s;
+    border-right: 3px solid var(--clr);
+    -webkit-text-stroke: 1px var(--clr);
+}
+
+#header ul li a:hover::before {
+    width: 100%;
+    filter: drop-shadow(0 0 25px var(--clr));
+}
+
+nav {
+    padding: 10px 0;
+}
+/* Estilos para el segundo ul */
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav li {
+    margin: 0 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #101820;
+    font-weight: bold;
+    font-size: 16px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #751313;
+}
+
+nav a::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background-color: #101820;
+    transform: scaleX(0);
+    transform-origin: bottom right;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+nav a:hover::before {
+    transform: scaleX(1);
+    background-color: #751313;
+}
+
+@media only screen and (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav li {
+        margin: 10px 0;
+    }
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+}
+
+#calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 20px;
+}
+
+.day {
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.day:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.exercise {
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    background-color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    transition: box-shadow 0.3s ease; /* Efecto de transición */
+}
+
+.exercise:hover {
+    box-shadow: 0 10px 10px rgba(0.2, 0.2, 0.2, 0.2); /* Efecto de sombra aumentado al pasar el ratón */
+}
+
+
+.exercise h3 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+}
+
+.exercise p {
+    color: #666;
+}
+
+.exercise a {
+    display: block;
+    margin-top: 15px;
+    color: #fff;
+    background-color: #4CAF50;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.exercise a:hover {
+    background-color: #45a049;
+}
+
+.exercise .completado-btn {
+    display: block;
+    margin-top: 15px;
+    color: #000;
+    background-color: #eaeaea;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+}
+
+.exercise .completado-btn:hover {
+    background-color: #eaeaea;
+}
+
+/* Nuevos estilos para la imagen */
+.exercise img {
+    max-width: 40%; /* Reducción del tamaño máximo de la imagen al 80% del contenedor */
+    height: auto; /* La altura se ajusta automáticamente para mantener la proporción */
+    border-radius: 8px; /* Agregando bordes redondeados */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    transition: box-shadow 0.3s ease; /* Efecto de transición */
+}
+
+.exercise img:hover {
+    box-shadow: 0 15px 8px rgba(0, 0, 0, 0.2); /* Efecto de sombra aumentado al pasar el ratón */
+}
+
+@media only screen and (min-width: 600px) {
+    #calendar {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+

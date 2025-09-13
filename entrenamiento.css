@@ -1,0 +1,98 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    transition: background-color 0.5s ease;
+  }
+  
+  header {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  h1 {
+    margin: 0;
+  }
+  
+  section {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  h2 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.5em;
+  }
+  
+  #calendar {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); /* Cambiado a 7 columnas para cada día de la semana */
+    gap: 20px;
+}
+
+.day {
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.day:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.exercise {
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column; /* Cambiado a disposición en columna para los ejercicios */
+    align-items: center;
+}
+  
+  .exercise h3 {
+    color: #4CAF50;
+    margin-bottom: 10px;
+  }
+  
+  .exercise p {
+    color: #666;
+  }
+  
+  .exercise a {
+    display: block;
+    margin-top: 15px;
+    color: #fff;
+    background-color: #4CAF50;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .exercise a:hover {
+    background-color: #45a049;
+  }
+  
+  @media only screen and (min-width: 600px) {
+    #calendar {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  
+  
